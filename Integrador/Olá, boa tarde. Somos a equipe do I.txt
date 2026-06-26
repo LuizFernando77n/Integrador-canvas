@@ -1,0 +1,23 @@
+Olá, boa tarde. Somos a equipe do Infinity Projects, composta por Luiz Fernando, Carlos Eduardo, Vitória, Pedro e Isaque.
+
+Quantos projetos, atividades e trabalhos desenvolvidos pelos alunos acabam esquecidos ao longo do tempo?
+
+De acordo com nossas pesquisas em muitas escolas e cursos técnicos, os professores acompanham produções criativas e inovadoras dos estudantes, porém grande parte desses projetos se perde por falta de organização, armazenamento e acompanhamento adequado. Além disso, muitos docentes enfrentam dificuldades para centralizar os trabalhos e acompanhar a evolução dos alunos de forma prática e organizada.
+
+Pensando nisso, desenvolvemos o Infinity Projects.
+
+O Infinity Projects é uma plataforma digital criada para auxiliar professores no armazenamento, organização e acompanhamento de projetos acadêmicos de forma simples, moderna e acessível.
+
+A plataforma permite adicionar projetos facilmente, pesquisar conteúdos rapidamente e organizar tudo por categorias, como inteligência artificial, aplicativos e desenvolvimento de sites. Além disso, o sistema possibilita que os professores acompanhem os trabalhos desenvolvidos pelos alunos, mantendo um histórico organizado das atividades realizadas.
+
+Nosso projeto vai além da organização de arquivos. Ele busca facilitar o acompanhamento pedagógico, incentivar o aprendizado prático e valorizar a criatividade e o desenvolvimento de competências importantes para o mercado de trabalho.
+
+Também entendemos que a plataforma contribui para a criação de um ambiente mais organizado, colaborativo e tecnológico dentro das instituições de ensino, auxiliando os professores na gestão dos projetos desenvolvidos em sala de aula.
+
+Acreditamos que ideias e projetos não devem ficar esquecidos em pastas ou computadores.
+
+Eles precisam ser organizados, acompanhados e valorizados para gerar oportunidades reais de aprendizado e desenvolvimento.
+
+Para a confecção do projeto, utilizamos as linguagens de marcação HTML e CSS para a construção do visual do site e a linguagem de programação PHP para a funcionalidade da plataforma, permitindo o armazenamento e gerenciamento de arquivos.
+
+Obrigado pela atenção.

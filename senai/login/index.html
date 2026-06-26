@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Login</title>
+    <link rel="stylesheet" href="style/style.css.css">
+</head>
+<body>
+    <div class="container-login">
+        <div class="cartao-login">
+            <div class="cabecalho-login">
+                <h2>Entrar</h2>
+                <p>Digite seus dados para acessar sua conta</p>
+            </div>
+            
+            <form class="formulario-login" id="loginForm" novalidate>
+                <div class="grupo-formulario">
+                    <div class="input-container">
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <label for="email">E-mail</label>
+                    </div>
+                    <span class="mensagem-erro" id="emailError"></span>
+                </div>
+
+                <div class="grupo-formulario">
+                    <div class="input-container container-senha">
+                        <input type="password" id="password" name="password" required autocomplete="current-password">
+                        <label for="password">Senha</label>
+                        <button type="button" class="botao-visualizar-senha" id="passwordToggle" aria-label="Mostrar senha">
+                            <span class="eye-icon"></span>
+                        </button>
+                    </div>
+                    <span class="mensagem-erro" id="passwordError"></span>
+                </div>
+
+                <div class="opcoes-formulario">
+                    <label class="lembrar-wrapper">
+                        <input type="checkbox" id="remember" name="remember">
+                        <span class="checkbox-label">
+                            <span class="checkmark"></span>
+                            Lembrar de mim
+                        </span>
+                    </label>
+                    <a href="#" class="forgot-password">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" class="botao-login">
+                    <span class="btn-text">Entrar</span>
+                    <span class="btn-loader"></span>
+                </button>
+            </form>
+
+            <div class="signup-link">
+                <p>Não tem uma conta? <a href="#">Criar conta</a></p>
+            </div>
+
+            <div class="mensagem-sucesso" id="successMessage">
+                <div class="success-icon">✓</div>
+                <h3>Login realizado com sucesso!</h3>
+                <p>Redirecionando para o painel...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../shared/js/form-utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
